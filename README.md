@@ -30,14 +30,14 @@ Preferred DNS server: 8.8.8.8
 
 Now open powershell or a terminal to ssh into the pwnagotchi
 
-Type: "ssh pi@10.0.02"
+Type:<br> "ssh pi@10.0.02"
 default-password: "raspberry"
 
 (Note: if you are receiving an error REMOTE HOST IDENTIFICATION HAS CHANGED! Look into your users folder and find the ".ssh" folder. Delete the key in there that is conflicting with the pwnagotchi. Be extra careful if you have multiple .ssh keys.)
 
 I advise you to change the password for security purposes.
 
-Type: "passwd"
+Type:<br> "passwd"
 Input default-password
 Input new-password
 <br>
@@ -51,7 +51,7 @@ Save changes
 <br>
 Next step you will need to check the "config.toml" file.
 
-Now input:
+Now input:<br>
 sudo nano /etc/pwnagotchi/config.toml
 <br>
 Edit the file to look like this:<br>
