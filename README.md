@@ -37,41 +37,41 @@ default-password: "raspberry"
 
 I advise you to change the password for security purposes.
 
-Type:<br> "passwd"
-Input default-password
-Input new-password
+Type:<br> "passwd"<br>
+Input default-password<br>
+Input new-password<br>
 <br>
-Now input:
-sudo nano /etc/ssh/sshd_config
-scroll to find #PermitRootLogin prohibit-password
-Delete the "#" and "prohibit-password"
-Add yes to the end of PermitRootLogin yes
-End result: "PermitRootLogin yes"
-Save changes
+Now input:<br>
+sudo nano /etc/ssh/sshd_config<br>
+scroll to find #PermitRootLogin prohibit-password<br>
+Delete the "#" and "prohibit-password"<br>
+Add yes to the end of PermitRootLogin yes<br>
+End result: "PermitRootLogin yes"<br>
+Save changes<br>
 <br>
-Next step you will need to check the "config.toml" file.
+Next step you will need to check the "config.toml" file.<br>
 
 Now input:<br>
-sudo nano /etc/pwnagotchi/config.toml
+sudo nano /etc/pwnagotchi/config.toml<br>
 <br>
 Edit the file to look like this:<br>
-main.name = "pwnagotchi"
-main.lang = "en"
-main.whitelist = [
-  "EXAMPLE_NETWORK",
-  "ANOTHER_EXAMPLE_NETWORK",
-  "fo:od:ba:be:fo:od",
-  "fo:od:ba"
-]
-
-ui.display.enabled = true
-ui.display.type = "waveshare_3" #Change this to match your screen
-ui.display.color = "black"
-ui.fps = 1
-
-ui.web.username = "pwnagotchi"
-ui.web.password = "pwnagotchi"
+main.name = "pwnagotchi"<br>
+main.lang = "en"<br>
+main.whitelist = [<br>
+  "EXAMPLE_NETWORK",<br>
+  "ANOTHER_EXAMPLE_NETWORK",<br>
+  "fo:od:ba:be:fo:od",<br>
+  "fo:od:ba"<br>
+]<br>
 <br>
-Now this should be what your file looks like. Edit "pwnagotchi" to your desired username or password for the webui. 
-
-Do not restart the pwnagotchi too soon!
+ui.display.enabled = true<br>
+ui.display.type = "waveshare_3" #Change this to match your screen<br>
+ui.display.color = "black"<br>
+ui.fps = 1<br>
+<br>
+ui.web.username = "pwnagotchi"<br>
+ui.web.password = "pwnagotchi"<br>
+<br>
+Now this should be what your file looks like. Edit "pwnagotchi" to your desired username or password for the webui. <br>
+<br>
+Do not restart the pwnagotchi too soon!<br>
