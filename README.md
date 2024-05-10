@@ -10,33 +10,33 @@ RNDIS Gadget installed into your computer
 Download any image file that satisfies your needs. 
 These images can be found through github, but if you would like a more streamlined resource, use <a href="https://pwnagotchi.org/">https://pwnagotchi.org/</a>
 
-After you have downloaded the image use balenaEtcher or any other software capable of flashing the image into a micro SD card.
-
-Once you have flashed the image onto the SD card, plug the SD card into the pwnagotchi.
-
-Turn on and plug into your laptop or PC.
-Open network connections and look for a RNDIS Gadget connection.
-Right-Click for properties, Scrolls down and double-Click IPv4, input the following information:
-
+After you have downloaded the image use balenaEtcher or any other software capable of flashing the image into a micro SD card.<br>
+<br>
+Once you have flashed the image onto the SD card, plug the SD card into the pwnagotchi.<br>
+<br>
+Turn on and plug into your laptop or PC.<br>
+Open network connections and look for a RNDIS Gadget connection.<br>
+Right-Click for properties, Scrolls down and double-Click IPv4, input the following information:<br>
+<br>
 Check - "Use the following IP address:"
-IP address: 10.0.0.1
-Subnet mask: 255.255.255.0
-Default gateway: 10.0.0.1
-
-Check- "Use the following DNS server addresses:" 
-Preferred DNS server: 8.8.8.8
-
-(Optional: Rename the connection, beware if you disconnect and it no longer shows. If that happens, go to device manager, click network adapters, at the top menu click view + view hidden devices. This helps if you want to rename a device that has already taken a name.)
-
-Now open powershell or a terminal to ssh into the pwnagotchi
-
-Type:<br> "ssh pi@10.0.02"
-default-password: "raspberry"
-
-(Note: if you are receiving an error REMOTE HOST IDENTIFICATION HAS CHANGED! Look into your users folder and find the ".ssh" folder. Delete the key in there that is conflicting with the pwnagotchi. Be extra careful if you have multiple .ssh keys.)
-
-I advise you to change the password for security purposes.
-
+IP address: 10.0.0.1<br>
+Subnet mask: 255.255.255.0<br>
+Default gateway: 10.0.0.1<br>
+<br>
+Check- "Use the following DNS server addresses:" <br>
+Preferred DNS server: 8.8.8.8<br>
+<br>
+(Optional: Rename the connection, beware if you disconnect and it no longer shows. If that happens, go to device manager, click network adapters, at the top menu click view + view hidden devices. This helps if you want to rename a device that has already taken a name.)<br>
+<br>
+Now open powershell or a terminal to ssh into the pwnagotchi<br>
+<br>
+Type:<br> "ssh pi@10.0.02"<br>
+default-password: "raspberry"<br>
+<br>
+(Note: if you are receiving an error REMOTE HOST IDENTIFICATION HAS CHANGED! Look into your users folder and find the ".ssh" folder. Delete the key in there that is conflicting with the pwnagotchi. Be extra careful if you have multiple .ssh keys.)<br>
+<br>
+I advise you to change the password for security purposes.<br>
+<br>
 Type:<br> "passwd"<br>
 Input default-password<br>
 Input new-password<br>
